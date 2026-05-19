@@ -134,22 +134,6 @@ API Security        █████████░░░░░░░ 50%
 
 ---
 
-# 📂 Featured Projects
-
-## 🔹 Security Writeups
-
-> Collection of solved labs and web security writeups.
-
-## 🔹 Vulnerable Web App Practice
-
-> Hands-on environment for learning vulnerabilities.
-
-## 🔹 Automation Scripts
-
-> Python & Bash scripts for recon and testing workflows.
-
----
-
 # 📊 GitHub Stats
 
 <div align="center">
